@@ -680,18 +680,26 @@
     });
 
     // Smooth active nav
-    const sections = document.querySelectorAll('section[id], footer[id]');
+    const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('nav a[href^="#"]');
-    window.addEventListener('scroll', () => {
+    function updateActiveNav() {
+      const triggerLine = window.innerHeight * 0.4;
       let current = '';
       sections.forEach(s => {
-        if (window.scrollY >= s.offsetTop - 100) current = s.id;
+        if (s.getBoundingClientRect().top <= triggerLine) current = s.id;
       });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4 && sections.length) {
+        current = sections[sections.length - 1].id;
+      }
       navLinks.forEach(a => {
+        if (getComputedStyle(a).backgroundColor !== 'rgba(0, 0, 0, 0)') return;
         a.style.color = a.getAttribute('href') === '#' + current ? 'var(--red)' : '';
       });
-    });
+    }
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    updateActiveNav();
   </script>
+
 </body>
 
 </html>

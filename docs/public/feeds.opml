@@ -188,11 +188,41 @@
                xmlUrl="https://www.linuxlinks.com/feed/"
                htmlUrl="https://www.linuxlinks.com/"/>
 
-      <outline text="Notícias Diversas"
-               title="Notícias Diversas"
+      <outline text="DistroWatch 1"
+               title="DistroWatch"
                type="rss"
-               xmlUrl="https://lecompufop.github.io/LibreUFOP/feed.xml"
-               htmlUrl="https://lecompufop.github.io/LibreUFOP/"/>
+               xmlUrl="https://distrowatch.com/news/dw.xml"
+               htmlUrl="https://distrowatch.com/"/>
+
+      <outline text="DistroWatch 2"
+               title="DistroWatch"
+               type="rss"
+               xmlUrl="https://distrowatch.com/news/dwd.xml"
+               htmlUrl="https://distrowatch.com/"/>
+
+      <outline text="DistroWatch 3"
+               title="DistroWatch"
+               type="rss"
+               xmlUrl="https://distrowatch.com/news/headline.xml"
+               htmlUrl="https://distrowatch.com/"/>
+
+      <outline text="DistroWatch 4"
+               title="DistroWatch"
+               type="rss"
+               xmlUrl="https://distrowatch.com/news/dww.xml"
+               htmlUrl="https://distrowatch.com/"/>
+
+      <outline text="DistroWatch 5"
+               title="DistroWatch"
+               type="rss"
+               xmlUrl="https://distrowatch.com/news/dwp.xml"
+               htmlUrl="https://distrowatch.com/"/>
+
+<!--       <outline text="Notícias Diversas" -->
+<!--                title="Notícias Diversas" -->
+<!--                type="rss" -->
+<!--                xmlUrl="https://lecompufop.github.io/LibreUFOP/feed.xml" -->
+<!--                htmlUrl="https://lecompufop.github.io/LibreUFOP/"/> -->
 
     </outline>
 
